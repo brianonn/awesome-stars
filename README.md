@@ -346,7 +346,7 @@
 - [amlwwalker/wingit](https://github.com/amlwwalker/wingit) - Open Source End-End Encryption File Sharing App
 - [iximiuz/labctl](https://github.com/iximiuz/labctl) - iximiuz Labs control - start remote microVM playgrounds from the command line.
 - [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash) - A rich terminal UI for GitHub that doesn't break your flow.
-- [micro/go-micro](https://github.com/micro/go-micro) - A framework for apps, agents, and services
+- [micro/go-micro](https://github.com/micro/go-micro) - An agent harness and service framework for Go.
 - [tinyauthapp/tinyauth](https://github.com/tinyauthapp/tinyauth) - The tiniest OpenID Certified™ authorization and authentication server you have ever seen.
 - [go-kit/kit](https://github.com/go-kit/kit) - A standard library for microservices.
 - [go-jet/jet](https://github.com/go-jet/jet) - Type safe SQL builder with code generation and automatic query result data mapping
@@ -441,14 +441,14 @@
 - [bitnami/sealed-secrets](https://github.com/bitnami/sealed-secrets) - A Kubernetes controller and tool for one-way encrypted Secrets
 - [snail007/goproxy](https://github.com/snail007/goproxy) - 🔥  Proxy is a high performance HTTP(S) proxies, SOCKS5 proxies,WEBSOCKET, TCP, UDP proxy server implemented by golang. Now, it supports chain-style proxies,nat forwarding in different lan,TCP/UDP port
 - [tomnomnom/gf](https://github.com/tomnomnom/gf) - A wrapper around grep, to help you grep for things
-- [siderolabs/talos](https://github.com/siderolabs/talos) - Talos Linux is a modern Linux distribution built for Kubernetes.
+- [siderolabs/talos](https://github.com/siderolabs/talos) - Talos Linux is a secure, immutable, minimal OS for Kubernetes, virtual machines, and containers.
 - [songgao/water](https://github.com/songgao/water) - A simple TUN/TAP library written in native Go.
 - [kballard/go-shellquote](https://github.com/kballard/go-shellquote) - Go utilities for performing shell-like word splitting/joining
 - [opencoff/go-srp](https://github.com/opencoff/go-srp) - SRP implementation in pure golang
 - [loov/goda](https://github.com/loov/goda) - Go Dependency Analysis toolkit
 - [kisielk/godepgraph](https://github.com/kisielk/godepgraph) - A Go dependency graph visualization tool
 - [jbirms/ok-zoomer](https://github.com/jbirms/ok-zoomer) - A Go program that takes an image, uses pigo to detect a face, and creates a gif that zooms in on the face
-- [esimov/pigo](https://github.com/esimov/pigo) - Go native computer vision library for object recognition, fast face detection, pupil/eyes localization and facial landmark points detection.
+- [esimov/pigo](https://github.com/esimov/pigo) - Native Go computer vision library for object recognition, fast face detection, pupil/eyes localization and facial landmark points detection.
 - [kardianos/service](https://github.com/kardianos/service) - Run go programs as a service on major platforms.
 - [getsops/sops](https://github.com/getsops/sops) - Simple and flexible tool for managing secrets
 - [segmentio/ksuid](https://github.com/segmentio/ksuid) - K-Sortable Globally Unique IDs
@@ -710,6 +710,7 @@
 
 ## Others 
 
+- [launchiamenterprise/keyrunner](https://github.com/launchiamenterprise/keyrunner) - Governed API and agent runtime for desktop, VS Code, and CLI. Secure API testing, mocking, automation, secret protection, and controlled AI tool access.
 - [kardolus/prompts](https://github.com/kardolus/prompts) - Collection of AI prompts
 - [KilianKegel/Howto-create-a-UEFI-Shell-Boot-Drive](https://github.com/KilianKegel/Howto-create-a-UEFI-Shell-Boot-Drive) - Howto create a UEFI Shell Boot Device
 - [jsonwebtoken/jwt-skills](https://github.com/jsonwebtoken/jwt-skills) - Agent skills that help decode, encode and validate JSON Web Tokens
