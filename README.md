@@ -188,7 +188,7 @@
 - [tihirvon/dex](https://github.com/tihirvon/dex) - Dextrous text editor
 - [Guzunty/Pi](https://github.com/Guzunty/Pi) - This repository contains resources to support the Guzunty Pi IO expansion board
 - [SasaKaranovic/USB-Power-supply-Active-Load-Tester](https://github.com/SasaKaranovic/USB-Power-supply-Active-Load-Tester) - Open Source Open Hardware USB Power Supply Active Load testing unit
-- [lwindolf/liferea](https://github.com/lwindolf/liferea) - Liferea (Linux Feed Reader), a news reader for GTK/GNOME (mirror for https://codeberg.org/lwindolf/liferea)
+- [lwindolf/liferea](https://github.com/lwindolf/liferea) - Liferea (Linux Feed Reader), a news reader for GTK/GNOME (moved to https://codeberg.org/lwindolf/liferea)
 - [limpkin/mooltipass](https://github.com/limpkin/mooltipass) - Github repository dedicated to the mooltipass project
 - [kumina/fakemac](https://github.com/kumina/fakemac) - 
 - [packetlss/amonra_bootable_recovery](https://github.com/packetlss/amonra_bootable_recovery) - The source for the various recovery images by amon_ra for Android phones. See wiki for branch descriptions. Additional binaries can be built from http://github.com/packetlss/android_bootable_recovery
@@ -993,7 +993,7 @@
 - [SimonLammer/dotfiles](https://github.com/SimonLammer/dotfiles) - 
 - [PapirusDevelopmentTeam/papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) - Pixel perfect icon theme for Linux
 - [moovweb/gvm](https://github.com/moovweb/gvm) - Go Version Manager
-- [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) - Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1300 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xresources
+- [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) - Our next-generation, interactive app is currently in beta!  Come try it out at https://terminalthemes.com! Over 1300 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xr
 - [docker/docker-bench-security](https://github.com/docker/docker-bench-security) - The Docker Bench for Security is a script that checks for dozens of common best-practices around deploying Docker containers in production.
 - [prabirshrestha/simple-ubuntu-installer](https://github.com/prabirshrestha/simple-ubuntu-installer) - simple encrypted zfs ubuntu installer
 - [FydeOS/chromium_os-vm-vmware](https://github.com/FydeOS/chromium_os-vm-vmware) - Build and run your Chromium OS on VMWare virtual machine client
