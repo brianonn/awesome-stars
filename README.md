@@ -578,6 +578,7 @@
 - [gildas-lormeau/SingleFile](https://github.com/gildas-lormeau/SingleFile) - Web Extension for saving a faithful copy of a complete web page in a single HTML file
 - [xiam/go-playground](https://github.com/xiam/go-playground) - Your own Go Playground (for demos and workshops)
 - [buggerjs/bugger-daemon](https://github.com/buggerjs/bugger-daemon) - Brings buggers together
+- [homer-dashboard/homer](https://github.com/homer-dashboard/homer) - A very simple static homepage for your server.
 - [johnshearing/MyEtherWalletOffline](https://github.com/johnshearing/MyEtherWalletOffline) - Fork of MyEtherWallet with Additions for Offline Use With An Air-Gapped Raspberry Pi
 - [knrt10/kubernetes-basicLearning](https://github.com/knrt10/kubernetes-basicLearning) - Understand kubernetes step by step. A simple repo for beginners :fire:
 - [smoqadam/url-to-qrcode-firefox-addon](https://github.com/smoqadam/url-to-qrcode-firefox-addon) - an add-on to convert current url to qr code !!
@@ -1119,7 +1120,6 @@
 ## Vue 
 
 - [pipipi-pikachu/PPTist](https://github.com/pipipi-pikachu/PPTist) - PowerPoint-ist（/'pauəpɔintist/）, An online presentation application that replicates most of the commonly used features of MS PowerPoint, allowing for the editing and presentation of PPT online. It als
-- [homer-dashboard/homer](https://github.com/homer-dashboard/homer) - A very simple static homepage for your server.
 - [matfish2/vue-stripe](https://github.com/matfish2/vue-stripe) - Vue.js 2 Stripe checkout component
 - [awkweb/notational](https://github.com/awkweb/notational) - Real-time notes app built with Vue.js
 
